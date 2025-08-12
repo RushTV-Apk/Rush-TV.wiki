@@ -16,7 +16,7 @@ Stable internet
 Download (Official Source)
 Open your browser.
 
-Go to https://rushtv.net/
+Go to official Portal
 
 Tap Download and wait for the direct link.
 
@@ -40,7 +40,7 @@ Browse Home for live TV and VOD rows.
 Tap to play. Use Search to find titles.
 
 Update
-Return to https://rushtv.net/ for the latest APK.
+Return to the official website for the latest APK.
 
 Install over the current version.
 
@@ -61,7 +61,7 @@ If you get .xapk, use a trusted XAPK installer.
 Prefer the standard APK from the official site when possible.
 
 Legal and Safety
-Use the official link to avoid tampered files: https://rushtv.net/
+Use the official link to avoid tampered files:
 
 Support
 Open an issue with your device model, Android version, steps taken, and a short log of the error.
